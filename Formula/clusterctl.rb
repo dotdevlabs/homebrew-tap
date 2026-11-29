@@ -5,20 +5,20 @@
 class Clusterctl < Formula
   desc "Cluster lifecycle management CLI tool"
   homepage "https://github.com/dotdevlabs/clusterctl"
-  version "0.2.9"
+  version "0.2.10"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.9/clusterctl_darwin_amd64.tar.gz"
-      sha256 "b1a3205189d0b2bef16b819bbe6be615f8ad1ae6c6ca93a4fe0f08f25ca42dff"
+      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.10/clusterctl_darwin_amd64.tar.gz"
+      sha256 "30f984b1e3321f451867e69805baa5fd8bcfbad47d30d25c7437471534c71610"
 
       define_method(:install) do
         bin.install "clusterctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.9/clusterctl_darwin_arm64.tar.gz"
-      sha256 "7a84e00c2b8bc8059130b800b662ba9daf5e3b4e56b447ad39edf6c7765a0ca1"
+      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.10/clusterctl_darwin_arm64.tar.gz"
+      sha256 "8e6dbb59a46273722181db0d954ac15742100c97df47339b530e62692fc436a8"
 
       define_method(:install) do
         bin.install "clusterctl"
@@ -28,15 +28,15 @@ class Clusterctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.9/clusterctl_linux_amd64.tar.gz"
-      sha256 "dbc9b0ee908248f521b10b79e8aaa47c3644ec004632c88bc5ec23237ab10bfd"
+      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.10/clusterctl_linux_amd64.tar.gz"
+      sha256 "67155c2c6345127cd181d769f88cb5bfeacd49ee174a9056922085dcafde5866"
       define_method(:install) do
         bin.install "clusterctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.9/clusterctl_linux_arm64.tar.gz"
-      sha256 "306e176ce7917876ecee07b843249e480c09ddd8db2567712ce20f552e0810bf"
+      url "https://github.com/dotdevlabs/clusterctl/releases/download/v0.2.10/clusterctl_linux_arm64.tar.gz"
+      sha256 "3e443d0b5a902e362ce96363dde43d4bae739acba21ed205adfcdeca753ea227"
       define_method(:install) do
         bin.install "clusterctl"
       end
