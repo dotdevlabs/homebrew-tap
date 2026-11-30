@@ -5,20 +5,20 @@
 class Autonomatctl < Formula
   desc "CLI for Autonomat, generated from its OpenAPI contract"
   homepage "https://github.com/dotdevlabs/autonomatctl"
-  version "0.0.43"
+  version "0.0.72"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.43/autonomatctl_darwin_amd64.tar.gz"
-      sha256 "c4632d984e3655c89d3c10b5274e547d334ac0857932940b639106ef7de41cc2"
+      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.72/autonomatctl_darwin_amd64.tar.gz"
+      sha256 "93aa42b0990cef1392b10fb63397cf7048055cb25822d646007db2778ca8bd2b"
 
       define_method(:install) do
         bin.install "autonomatctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.43/autonomatctl_darwin_arm64.tar.gz"
-      sha256 "0ab3dba480d257df369325824365f7cf8c52908e94c62a15516bd3fa6986dd73"
+      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.72/autonomatctl_darwin_arm64.tar.gz"
+      sha256 "cc134ae3f24457388208dc29b21bdf3428e131dfc77ebe5c0624699d29068783"
 
       define_method(:install) do
         bin.install "autonomatctl"
@@ -28,15 +28,15 @@ class Autonomatctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.43/autonomatctl_linux_amd64.tar.gz"
-      sha256 "4ee5dc5a2113e5ab58f92ac94d58bc036476d0ae34c0d1ecb4277400c7cb1305"
+      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.72/autonomatctl_linux_amd64.tar.gz"
+      sha256 "32301ecce1d4f895af9ff6613e5e14cff3b31c8f3f90a18634b982cf3917d001"
       define_method(:install) do
         bin.install "autonomatctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.43/autonomatctl_linux_arm64.tar.gz"
-      sha256 "f2ae1caa2898f39f2603bac237c0438042634aafdb718b6cf0aed7a89b3a29c5"
+      url "https://github.com/dotdevlabs/autonomatctl/releases/download/v0.0.72/autonomatctl_linux_arm64.tar.gz"
+      sha256 "d4dc83caef2a556cd82d11ee89bf5ea52af65d2af09e9769e94e4072ec5793b9"
       define_method(:install) do
         bin.install "autonomatctl"
       end
