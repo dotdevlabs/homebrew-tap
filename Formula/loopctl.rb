@@ -5,20 +5,20 @@
 class Loopctl < Formula
   desc "CLI tool for managing the LoopControl platform"
   homepage "https://github.com/dotdevlabs/loopctl"
-  version "0.2.24"
+  version "0.2.25"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.24/loopctl_darwin_amd64.tar.gz"
-      sha256 "37351f7c788f2cfda924063ddb9ab71cbaa6ff711a110f6dddf0bf596de9b2c1"
+      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.25/loopctl_darwin_amd64.tar.gz"
+      sha256 "52349d826d53d79e39b65c038461a98b7e132630ee9a7020c1242018eeae5041"
 
       define_method(:install) do
         bin.install "loopctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.24/loopctl_darwin_arm64.tar.gz"
-      sha256 "2e109a3aeada65c3cb39837850f6fab5536406c15d8d6289c778d6a3cbfe8f6c"
+      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.25/loopctl_darwin_arm64.tar.gz"
+      sha256 "fce87935bfa26e2e06e098b49a454fa1617fc691d7189911abd5bced004e3e79"
 
       define_method(:install) do
         bin.install "loopctl"
@@ -28,15 +28,15 @@ class Loopctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.24/loopctl_linux_amd64.tar.gz"
-      sha256 "29dc4242ab226c53baee0f5cd2881530bc40f5f5e58b1db889c6cb86a64f4033"
+      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.25/loopctl_linux_amd64.tar.gz"
+      sha256 "ef7d437fd5ea770761a4c29eff3e38c89cb01049bb82b9202b0dd9a9470a8cdd"
       define_method(:install) do
         bin.install "loopctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.24/loopctl_linux_arm64.tar.gz"
-      sha256 "d44c7b4b726beec9afb82575767ea09734828bf8860a5ef5c98fdcfa1c978785"
+      url "https://github.com/dotdevlabs/loopctl/releases/download/v0.2.25/loopctl_linux_arm64.tar.gz"
+      sha256 "83a45af1ff685e5d097ae6d01e3e7ceb7550b145a3dfd45105ebb5ff2fc20e52"
       define_method(:install) do
         bin.install "loopctl"
       end
